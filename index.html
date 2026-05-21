@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Melburay Ltd | Supporting Young Lives</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Lexend:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-bright": "#faf8ff",
+                        "on-background": "#191b22",
+                        "inverse-on-surface": "#f0f0fa",
+                        "tertiary-fixed": "#ffdea4",
+                        "on-secondary-container": "#09657f",
+                        "secondary-fixed-dim": "#89d0ed",
+                        "inverse-surface": "#2e3038",
+                        "surface-container": "#ededf7",
+                        "error": "#ba1a1a",
+                        "on-surface-variant": "#424752",
+                        "on-tertiary": "#ffffff",
+                        "background": "#faf8ff",
+                        "on-secondary-fixed": "#001f29",
+                        "on-primary-fixed-variant": "#00468c",
+                        "secondary-container": "#9ae1ff",
+                        "primary-fixed-dim": "#a9c7ff",
+                        "on-secondary": "#ffffff",
+                        "on-secondary-fixed-variant": "#004d62",
+                        "surface-container-highest": "#e1e2ec",
+                        "primary": "#00478d",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-fixed-variant": "#5d4200",
+                        "surface-tint": "#005db6",
+                        "on-primary-container": "#c8daff",
+                        "surface-container-low": "#f2f3fd",
+                        "outline-variant": "#c2c6d4",
+                        "primary-fixed": "#d6e3ff",
+                        "surface-variant": "#e1e2ec",
+                        "outline": "#727783",
+                        "on-primary-fixed": "#001b3d",
+                        "secondary": "#0c6780",
+                        "on-surface": "#191b22",
+                        "surface": "#faf8ff",
+                        "tertiary": "#5e4300",
+                        "primary-container": "#005eb8",
+                        "on-tertiary-container": "#ffd481",
+                        "surface-dim": "#d9d9e3",
+                        "on-primary": "#ffffff",
+                        "surface-container-high": "#e7e7f1",
+                        "on-error": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "tertiary-fixed-dim": "#fbbc2e",
+                        "tertiary-container": "#7c5900",
+                        "inverse-primary": "#a9c7ff",
+                        "secondary-fixed": "#baeaff",
+                        "error-container": "#ffdad6",
+                        "on-tertiary-fixed": "#261900"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "body": ["Lexend"],
+                        "label": ["Lexend"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Lexend', sans-serif; }
+        h1, h2, h3 { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .glass-nav { backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+    </style>
+</head>
+<body class="bg-surface text-on-surface selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- TopNavBar Component -->
+<nav class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl shadow-sm h-20">
+<div class="flex justify-between items-center max-w-7xl mx-auto px-8 h-full">
+<a href="index.html" class="text-2xl font-bold text-blue-900 tracking-tight" style="font-family:'Plus Jakarta Sans',sans-serif;">Melburay Ltd</a>
+<div class="hidden md:flex items-center gap-8">
+<a class="font-bold text-sm tracking-tight text-blue-700 border-b-2 border-blue-700 pb-1" href="index.html" style="font-family:'Plus Jakarta Sans',sans-serif;">Home</a>
+<a class="font-bold text-sm tracking-tight text-blue-900/70 hover:text-blue-900 transition-colors duration-300" href="about.html" style="font-family:'Plus Jakarta Sans',sans-serif;">About Us</a>
+<a class="font-bold text-sm tracking-tight text-blue-900/70 hover:text-blue-900 transition-colors duration-300" href="services.html" style="font-family:'Plus Jakarta Sans',sans-serif;">Services</a>
+<a class="font-bold text-sm tracking-tight text-blue-900/70 hover:text-blue-900 transition-colors duration-300" href="our-homes.html" style="font-family:'Plus Jakarta Sans',sans-serif;">Our Homes</a>
+<a class="font-bold text-sm tracking-tight text-blue-900/70 hover:text-blue-900 transition-colors duration-300" href="referrals.html" style="font-family:'Plus Jakarta Sans',sans-serif;">Referrals</a>
+<a class="font-bold text-sm tracking-tight text-blue-900/70 hover:text-blue-900 transition-colors duration-300" href="safeguarding.html" style="font-family:'Plus Jakarta Sans',sans-serif;">Safeguarding</a>
+<a class="font-bold text-sm tracking-tight text-blue-900/70 hover:text-blue-900 transition-colors duration-300" href="careers.html" style="font-family:'Plus Jakarta Sans',sans-serif;">Careers</a>
+</div>
+<a href="contact.html" class="bg-primary text-on-primary px-8 py-2.5 rounded-full font-bold text-sm hover:opacity-90 transition-all">
+    Contact
+</a>
+</div>
+</nav>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative min-h-[870px] flex items-center overflow-hidden bg-surface">
+<div class="max-w-7xl mx-auto px-8 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center relative z-10">
+<div class="lg:col-span-7 space-y-8">
+<div class="inline-flex items-center gap-2 px-4 py-2 bg-secondary-container text-on-secondary-container rounded-full text-sm font-semibold">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">favorite</span>
+Dedicated Children's Residential Care
+</div>
+<h1 class="text-6xl md:text-7xl font-extrabold text-primary leading-[1.1] tracking-tight">
+Supporting Young Lives with Care, <span class="text-secondary">Structure</span>, and Compassion
+</h1>
+<p class="text-xl text-on-surface-variant max-w-xl" style="font-family:'Lexend',sans-serif;">
+At Melburay Ltd, we create nurturing environments where children and young people with neurodivergent needs find the stability and support they need to thrive.
+</p>
+<div class="flex flex-wrap gap-4 pt-4">
+<a href="referrals.html" class="px-8 py-4 bg-primary text-on-primary rounded-full font-semibold text-lg hover:shadow-xl transition-all">
+    Refer a Child
+</a>
+<a href="services.html" class="px-8 py-4 bg-secondary-container text-on-secondary-container rounded-full font-semibold text-lg hover:shadow-lg transition-all">
+    Our Services
+</a>
+</div>
+</div>
+<div class="lg:col-span-5 relative">
+<div class="aspect-square rounded-xl overflow-hidden shadow-2xl rotate-3 bg-surface-container-highest">
+<img alt="Happy Child" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAgtrXZElnBL04CctKq581zBZJy8KqWBFqEF7J8vBM7p1Maj-viyKxm6u7pfIswX3NtYqWKEDZ0pRtbUP5U1P-sQpUcErhiuScqmRJnCG8AU3a3CJGScs98H0mxnnVzVtElCcoEojIR6BzVK79KjIz-EQ2N3DTSvF650E04R4jTzHXDYbrjTwekvb_GuLJReEvVes8aev5_fdkxihourbWWh7Pe0F2wZCU7Cjs7GyLHk9i2h8IevleLltIVqwRSVNuxYXcFSXNZSPw"/>
+</div>
+<div class="absolute -bottom-8 -left-8 aspect-[4/3] w-64 rounded-lg overflow-hidden shadow-xl -rotate-6 border-8 border-surface-container-lowest hidden md:block">
+<img alt="Caring interaction" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCArkan0Mt5xvFKygfHArJ7C6cy7QA4LgG9_c2IOfoPOXf7smVIUgIkZ9C98px9xzt61NzCbMHv6v9AEizys4Uxm5uz9p3Ton-qRrSHuXR1DM72BM4XoWSCdgznd-ZpkekXZiDl0vzkBHdD-3O_lYMxCR6sHJ5SFLnDd0mTcLmUr1q3yykkD-ZREQ7qTnA4kzqqP3gOmeUjm1CZTSr2BhyWmfAsNP2SJhAc7D5fl9XP9TnXSS-oHXoVhk30m6eEp6KEI5kceSqqw7I"/>
+</div>
+</div>
+</div>
+<div class="absolute top-0 right-0 w-1/2 h-full bg-gradient-to-bl from-primary/5 to-transparent rounded-bl-full -z-0"></div>
+</section>
+<!-- Intro Section -->
+<section class="py-24 bg-surface-container-low">
+<div class="max-w-7xl mx-auto px-8">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+<div>
+<h2 class="text-4xl font-bold text-primary mb-6">Who We Are</h2>
+<div class="space-y-6 text-lg text-on-surface-variant leading-relaxed">
+<p>Melburay Ltd is a specialist provider of residential care homes for children and young people. Our mission is to bridge the gap between clinical support and domestic comfort, providing a "digital sanctuary" that feels like a home, not a hospital.</p>
+<p>We specialize in supporting children with ADHD, DMDD, and autism, focusing on reducing visual noise and environmental stressors to facilitate emotional regulation and personal growth.</p>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="p-8 bg-surface-container-lowest rounded-lg shadow-sm">
+<span class="material-symbols-outlined text-4xl text-primary mb-4 block">home_health</span>
+<h3 class="text-xl font-bold text-primary mb-2">Safe Spaces</h3>
+<p class="text-sm text-on-surface-variant">Environments designed specifically for neuro-inclusive comfort.</p>
+</div>
+<div class="p-8 bg-surface-container-lowest rounded-lg shadow-sm mt-8">
+<span class="material-symbols-outlined text-4xl text-secondary mb-4 block">groups</span>
+<h3 class="text-xl font-bold text-primary mb-2">Expert Team</h3>
+<p class="text-sm text-on-surface-variant">Highly trained staff with deep experience in complex care needs.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Bento Grid -->
+<section class="py-24 bg-surface">
+<div class="max-w-7xl mx-auto px-8">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-extrabold text-primary mb-4">Our Core Services</h2>
+<p class="text-on-surface-variant max-w-2xl mx-auto">Tailored support structures designed to empower young people towards a brighter horizon.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 h-auto md:h-[600px]">
+<div class="md:col-span-2 bg-primary-container text-on-primary rounded-xl p-10 flex flex-col justify-end relative overflow-hidden group">
+<div class="absolute top-0 right-0 p-8 opacity-20 group-hover:scale-110 transition-transform duration-500">
+<span class="material-symbols-outlined text-9xl">bedroom_child</span>
+</div>
+<h3 class="text-3xl font-bold mb-4">Long-term Residential Care</h3>
+<p class="text-on-primary-container text-lg max-w-lg mb-6">Stable, therapeutic housing for children requiring consistent support and structured daily routines in a warm family environment.</p>
+<a class="inline-flex items-center gap-2 font-bold group" href="services.html">
+    Learn more <span class="material-symbols-outlined group-hover:translate-x-2 transition-transform">arrow_forward</span>
+</a>
+</div>
+<div class="bg-secondary-container text-on-secondary-container rounded-xl p-10 flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-4xl mb-6 block">psychology</span>
+<h3 class="text-2xl font-bold mb-4">Therapeutic Support</h3>
+</div>
+<p class="font-medium">Integrated therapeutic interventions including occupational therapy and emotional regulation coaching.</p>
+</div>
+<div class="bg-surface-container-high text-on-surface rounded-xl p-10 flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-4xl text-primary mb-6 block">school</span>
+<h3 class="text-2xl font-bold mb-4">Educational Support</h3>
+</div>
+<p class="text-on-surface-variant font-medium">Liaising with educational providers to ensure every child reaches their academic potential through tailored learning plans.</p>
+</div>
+<div class="md:col-span-2 bg-tertiary-fixed text-on-tertiary-fixed rounded-xl p-10 flex items-center justify-between">
+<div class="max-w-md">
+<h3 class="text-2xl font-bold mb-2">Transition Planning</h3>
+<p class="font-medium">Preparing young people for adulthood with life skills and independent living preparation.</p>
+</div>
+<span class="material-symbols-outlined text-6xl opacity-40">moving</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Trust Indicators -->
+<section class="py-24 bg-primary text-on-primary relative overflow-hidden">
+<div class="max-w-7xl mx-auto px-8 relative z-10">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 text-center">
+<div class="space-y-4">
+<div class="text-5xl font-extrabold text-secondary-fixed">100%</div>
+<p class="text-lg opacity-90">Ofsted Readiness &amp; Compliance</p>
+</div>
+<div class="space-y-4">
+<div class="text-5xl font-extrabold text-secondary-fixed">15+</div>
+<p class="text-lg opacity-90">Years Average Staff Experience</p>
+</div>
+<div class="space-y-4">
+<div class="text-5xl font-extrabold text-secondary-fixed">24/7</div>
+<p class="text-lg opacity-90">On-call Specialized Support</p>
+</div>
+<div class="space-y-4">
+<div class="text-5xl font-extrabold text-secondary-fixed">Safeguarding</div>
+<p class="text-lg opacity-90">Our Primary Core Commitment</p>
+</div>
+</div>
+</div>
+<div class="absolute inset-0 opacity-10 pointer-events-none bg-[radial-gradient(#ffffff_1px,transparent_1px)] [background-size:20px_20px]"></div>
+</section>
+<!-- Final CTA -->
+<section class="py-32 bg-surface">
+<div class="max-w-5xl mx-auto px-8">
+<div class="bg-surface-container-low rounded-xl p-12 md:p-20 text-center relative overflow-hidden">
+<div class="relative z-10">
+<h2 class="text-4xl md:text-5xl font-extrabold text-primary mb-8 leading-tight">Start a Nurturing Journey With Us Today</h2>
+<div class="flex flex-col sm:flex-row gap-4 justify-center">
+<a href="contact.html" class="px-10 py-5 bg-primary text-on-primary rounded-full font-bold text-xl hover:shadow-2xl hover:-translate-y-1 transition-all">
+    Contact Our Team
+</a>
+<a href="referrals.html" class="px-10 py-5 bg-white text-primary border-2 border-primary/10 rounded-full font-bold text-xl hover:bg-white/50 transition-all">
+    Refer a Young Person
+</a>
+</div>
+</div>
+<div class="absolute -top-24 -left-24 w-64 h-64 bg-secondary-container/30 rounded-full blur-3xl"></div>
+<div class="absolute -bottom-24 -right-24 w-64 h-64 bg-primary-container/20 rounded-full blur-3xl"></div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-blue-900 w-full py-16">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 max-w-7xl mx-auto px-8">
+<div>
+<a href="index.html" class="text-xl font-bold text-white mb-6 block" style="font-family:'Plus Jakarta Sans',sans-serif;">Melburay Ltd</a>
+<p class="text-blue-100/80 font-light text-base leading-relaxed">Providing compassionate, structured residential care that prioritizes the emotional well-being of every child.</p>
+</div>
+<div>
+<h4 class="text-white font-semibold mb-6">Quick Links</h4>
+<div class="flex flex-col gap-4">
+<a class="text-blue-100/80 font-light text-base hover:text-blue-300 transition-all" href="our-homes.html">About Our Homes</a>
+<a class="text-blue-100/80 font-light text-base hover:text-blue-300 transition-all" href="services.html">Care Philosophies</a>
+<a class="text-blue-100/80 font-light text-base hover:text-blue-300 transition-all" href="careers.html">Staff Careers</a>
+<a class="text-blue-100/80 font-light text-base hover:text-blue-300 transition-all" href="about.html">Latest News</a>
+</div>
+</div>
+<div>
+<h4 class="text-white font-semibold mb-6">Policy &amp; Governance</h4>
+<div class="flex flex-col gap-4">
+<a class="text-blue-100/80 font-light text-base hover:text-blue-300 transition-all" href="#">Privacy Policy</a>
+<a class="text-blue-100/80 font-light text-base hover:text-blue-300 transition-all" href="#">Terms of Service</a>
+<a class="text-blue-100/80 font-light text-base hover:text-blue-300 transition-all" href="#">Ofsted Reports</a>
+<a class="text-blue-100/80 font-light text-base hover:text-blue-300 transition-all" href="safeguarding.html">Safeguarding Policy</a>
+</div>
+</div>
+<div>
+<h4 class="text-white font-semibold mb-6">Contact Us</h4>
+<p class="text-blue-100/80 font-light text-base mb-4">Head Office: 123 Care Street, Melburay City, UK</p>
+<div class="flex items-center gap-2 text-white font-semibold">
+<span class="material-symbols-outlined">call</span>
++44 20 8123 4567
+</div>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-8 mt-16 pt-8 border-t border-white/10 text-center">
+<p class="text-blue-100/60 font-light text-sm">© 2024 Melburay Ltd. All rights reserved. Registered with Ofsted.</p>
+</div>
+</footer>
+</body></html>
